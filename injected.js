@@ -154,9 +154,9 @@
     document.addEventListener('DOMContentLoaded', startObserving);
   }
 
-  // 兜底：每 8 秒检查一次（比原来 2 秒轻很多）
+  // 兜底：每 15 秒检查一次
   setInterval(() => {
     if (isVisible) processArticles();
-  }, 8000);
+  }, 15000);
 
 })();
