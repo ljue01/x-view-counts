@@ -4,7 +4,16 @@
 
 **不发送额外请求，不收集任何数据**。
 
-## 安装方法（Chrome / Edge / Brave / Arc 等）
+## 安装方式
+
+#### greasyfork 安装方法
+
+1. 先安装 [篡改猴 Tampermonkey](https://www.tampermonkey.net)
+2. 打开 [greasyfork](https://greasyfork.org/zh-CN/scripts/613066-x-view-counts)
+3. 点击 **安装此脚本**
+4. 打开或刷新 x.com 即可看到浏览量
+
+#### 本地安装方法（Chrome / Edge / Brave / Arc 等）
 
 1. 点击本页面右上角绿色的 **Code** → **Download ZIP**
 2. 解压下载的 ZIP 文件
@@ -12,7 +21,7 @@
 4. 打开右上角的 **开发者模式**
 5. 点击 **加载已解压的扩展程序**
 6. 选择刚才解压出来的文件夹（包含 `manifest.json` 的那个文件夹）
-7. 打开或刷新 https://x.com 即可看到浏览量
+7. 打开或刷新 x.com 即可看到浏览量
 
 ## 功能
 
@@ -29,9 +38,13 @@
 
 ## 更新
 
+#### 本地更新
 以后有更新直接重新下载 ZIP 覆盖原文件夹，然后在扩展管理页面点「重新加载」即可。
 
 或者移除插件，重新安装。
+
+#### greasyfork 更新
+在 greasyfork 插件信息页面点击 **reinstall version**/**重新安装** 即可。
 
 ## 免责声明
 
