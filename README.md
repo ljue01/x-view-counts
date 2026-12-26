@@ -1,4 +1,4 @@
-# X View Counts Restorer
+# X View Counts
 
 在 X（Twitter）时间线、个人主页、搜索结果等地方重新显示推文浏览量。
 
