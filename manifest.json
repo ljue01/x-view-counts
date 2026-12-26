@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "X View Counts Restorer (Optimized)",
+  "version": "1.1",
+  "description": "在 X 时间线重新显示推文浏览量（性能优化版）",
+  "permissions": [],
+  "host_permissions": ["https://x.com/*", "https://twitter.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["https://x.com/*", "https://twitter.com/*"]
+    }
+  ]
+}
